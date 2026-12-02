@@ -5,13 +5,22 @@ import java.util.List;
 
 public class UserStaticInfo {
     public static final String POSITION = "position";
-
+    public static final String USERS_SIGN_IN_INFO = "UsersSignInInfo";
+    public static final String USERS_PROFILE_INFO = "UsersProfileInfo";
+    public static final String PASSWORD = "password";
+    public static final String PROFILE_ID = "profileId";
+    public static final String NAME = "name";
+    public static final String AGE = "age";
+    public static final String STATE = "state";
+    public static String profileId = "";
+    public static String currentLogin = "";
+    public static String currentName = "";
+    public static String currentState = "";
+    public static int currentAge;
     public static final List<User> users = new ArrayList<>();
 
     public UserStaticInfo() {
-        if (users.size() == 0) {
-            AddUsersInList();
-        }
+        if (users.isEmpty()) AddUsersInList();
     }
 
     private void AddUsersInList() {

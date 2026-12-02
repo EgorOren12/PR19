@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:background="@color/colorBackground" android:padding="22dp" android:layout_width="match_parent" android:layout_height="match_parent">
+    <TextView android:text="PR19" android:textColor="@color/colorPrimary" android:textStyle="bold" android:textSize="15sp" android:letterSpacing="0.18" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <TextView android:id="@+id/titleText" android:text="@string/sign_title" android:textColor="@color/colorText" android:textStyle="bold" android:textSize="30sp" android:layout_marginTop="22dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <TextView android:text="@string/sign_subtitle" android:textColor="@color/colorMuted" android:textSize="15sp" android:layout_marginTop="5dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <TabHost android:id="@+id/tabHost" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="24dp">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <TabWidget android:id="@android:id/tabs" android:layout_width="match_parent" android:layout_height="52dp" android:background="@color/colorTealLight" android:padding="4dp"/>
+            <FrameLayout android:id="@android:id/tabcontent" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="14dp">
+                <ScrollView android:id="@+id/tabSignIn" android:fillViewport="true" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <LinearLayout android:orientation="vertical" android:background="@drawable/bg_card" android:padding="20dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:text="Вход в аккаунт" android:textColor="@color/colorText" android:textStyle="bold" android:textSize="21sp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16dp"/>
+                        <EditText android:id="@+id/LoginTextView" android:hint="@string/login_hint" android:singleLine="true" android:inputType="text" android:background="@drawable/bg_input" android:padding="15dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                        <EditText android:id="@+id/PasswordTextView" android:hint="@string/password_hint" android:singleLine="true" android:inputType="textPassword" android:background="@drawable/bg_input" android:padding="15dp" android:layout_marginTop="12dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                        <CheckBox android:id="@+id/RememberCheckBox" android:text="@string/remember_me" android:textColor="@color/colorMuted" android:buttonTint="@color/colorPrimary" android:layout_marginTop="8dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                        <Button android:id="@+id/SignInButton" android:text="@string/go_sign_in" android:textAllCaps="false" android:textSize="16sp" android:textColor="#FFFFFF" android:background="@drawable/bg_button" android:onClick="SignIn" android:layout_marginTop="14dp" android:layout_width="match_parent" android:layout_height="54dp"/>
+                    </LinearLayout>
+                </ScrollView>
+                <ScrollView android:id="@+id/tabSignUp" android:fillViewport="true" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <LinearLayout android:orientation="vertical" android:background="@drawable/bg_card" android:padding="20dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:text="Новый профиль" android:textColor="@color/colorText" android:textStyle="bold" android:textSize="21sp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16dp"/>
+                        <EditText android:id="@+id/NewLoginTextView" android:hint="@string/login_hint" android:singleLine="true" android:inputType="text" android:background="@drawable/bg_input" android:padding="14dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                        <EditText android:id="@+id/NewPasswordTextView" android:hint="@string/password_hint" android:singleLine="true" android:inputType="textPassword" android:background="@drawable/bg_input" android:padding="14dp" android:layout_marginTop="10dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                        <EditText android:id="@+id/NewNameTextView" android:hint="@string/name_hint" android:singleLine="true" android:inputType="textCapWords" android:background="@drawable/bg_input" android:padding="14dp" android:layout_marginTop="10dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                        <EditText android:id="@+id/NewAgeTextView" android:hint="@string/age_hint" android:singleLine="true" android:inputType="number" android:background="@drawable/bg_input" android:padding="14dp" android:layout_marginTop="10dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                        <EditText android:id="@+id/NewStateTextView" android:hint="@string/state_hint" android:singleLine="true" android:inputType="textCapSentences" android:background="@drawable/bg_input" android:padding="14dp" android:layout_marginTop="10dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                        <Button android:id="@+id/SignUpButton" android:text="@string/go_sign_up" android:textAllCaps="false" android:textSize="16sp" android:textColor="#FFFFFF" android:background="@drawable/bg_button" android:onClick="SignUp" android:layout_marginTop="16dp" android:layout_width="match_parent" android:layout_height="54dp"/>
+                    </LinearLayout>
+                </ScrollView>
+            </FrameLayout>
+        </LinearLayout>
+    </TabHost>
+    <TextView android:text="Твои данные синхронизируются через Firebase" android:textColor="@color/colorMuted" android:textSize="12sp" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="8dp"/>
+</LinearLayout>
